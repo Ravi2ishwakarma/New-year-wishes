@@ -1,0 +1,11 @@
+Is "media" folder mein files inhi naamon se rakho (sab chhote letters):
+
+welcome, meme1, meme2, meme3, video1 ke GIF pehle se hain.
+Apni file daalni ho to isi naam se rakho (jpg, png, mp4 etc.)
+song1.mp3 - shuru ke pages
+song2.mp3 - beech ke pages
+song3.mp3 - aakhri pages
+
+Photo/GIF/video: mp4, webm, gif, jpg, jpeg, png, webp
+Example: meme1.gif, video1.mp4, song1.mp3
+Naam badalne hon to index.html mein USKA aur MERA wali line badlo.
